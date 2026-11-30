@@ -56,12 +56,12 @@ Every dialog has a **How to use this** box (steps + why it matters) and a hover 
 ## Install
 
 1. Download `Gusset-<version>.zip` from the team's GitHub releases and unzip it.
-2. Double-click **Install Gusset (Mac).command** or **Install Gusset (Windows).bat**.
-   - Mac: if macOS says it can't be opened, right-click it > **Open** > **Open**.
-   - Windows: if it says "Windows protected your PC", click **More info** > **Run anyway**.
+2. Run the installer:
+   - Windows: double-click **Install Gusset (Windows).bat**. If it says "Windows protected your PC", click **More info** > **Run anyway**.
+   - Mac: see [Installing on a Mac](../README.md#installing-on-a-mac). In short: in Terminal, type `bash ` (with a space), drag **Install Gusset (Mac).command** in, press Return. No admin password needed. With an admin password you can instead use **System Settings > Privacy & Security > Open Anyway**.
 3. Open Fusion. The **GUSSET** tab appears by itself.
 
-The installer copies Gusset into Fusion's own add-ins folder (Mac: `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns/Gusset`, Windows: `%APPDATA%\Autodesk\Autodesk Fusion 360\API\AddIns\Gusset`), so no Scripts and Add-Ins steps are needed. It's safe to run again. An older copy in `FRC Plugins` is retired: its settings and picture cache move over and the folder is renamed "Gusset (old copy - safe to delete)". If both copies ever load, the installed one wins and the old one stays off.
+The installer copies Gusset into Fusion's own add-ins folder (Mac: `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns/Gusset`, Windows: `%APPDATA%\Autodesk\Autodesk Fusion 360\API\AddIns\Gusset`), so no Scripts and Add-Ins steps are needed. Nothing is written outside the student's own user folder, so it never needs admin rights; on a Mac the only hurdle is Gatekeeper, because the installer isn't signed by Apple. Running it with `bash` skips that check. It's safe to run again. An older copy in `FRC Plugins` is retired: its settings and picture cache move over and the folder is renamed "Gusset (old copy - safe to delete)". If both copies ever load, the installed one wins and the old one stays off.
 
 ## Updates
 

@@ -3,7 +3,9 @@
 #  Install Gusset (Mac) - double-click this file.
 #  Copies Gusset into Fusion's own add-ins folder, so it starts by itself with
 #  Fusion. Safe to run again: your settings, remembered choices and logs stay.
-#  If macOS says it "can't be opened", right-click this file > Open > Open.
+#  If macOS says it "can't be opened" (and you have no admin password):
+#    open Terminal, type "bash " (with a space), drag this file in, press Return.
+#  With an admin password: System Settings > Privacy & Security > Open Anyway.
 # =============================================================================
 set -u
 HERE="$(cd "$(dirname "$0")" && pwd)"

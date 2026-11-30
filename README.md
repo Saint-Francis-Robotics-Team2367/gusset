@@ -20,12 +20,45 @@ Every dialog teaches itself. Open any tool and read the **How to use this** box 
 ## Install (students, about 2 minutes)
 
 1. Go to this repo's **[Releases](../../releases/latest)** page and download **`Gusset-<version>.zip`**.
-2. Unzip it, then double-click the installer:
-   - **Mac:** `Install Gusset (Mac).command`. If macOS says it can't be opened, right-click it, choose **Open**, then **Open** again.
-   - **Windows:** `Install Gusset (Windows).bat`. If Windows says it protected your PC, click **More info**, then **Run anyway**.
+2. Unzip it, then run the installer for your computer:
+   - **Windows:** double-click `Install Gusset (Windows).bat`. If Windows says it protected your PC, click **More info**, then **Run anyway**.
+   - **Mac:** follow **[Installing on a Mac](#installing-on-a-mac)** below. macOS blocks downloaded installers, so there are a couple of extra steps.
 3. Open (or restart) Fusion. The **GUSSET** tab appears in the Design workspace.
 
 Nothing shows up? In Fusion, go to **Utilities > Add-Ins > Scripts and Add-Ins**, find **Gusset**, and press **Run**. Tick **Run on Startup** while you're there.
+
+### Installing on a Mac
+
+Gusset installs into your own user folder, so it **never needs an admin password**. What gets in the way is macOS: it won't open a downloaded installer from an unknown developer (Gusset isn't signed by Apple). Pick the way that fits your Mac.
+
+**Way 1: Terminal (works on every Mac, no admin needed). Use this one if you're not sure.**
+
+1. Unzip the download. You'll have a folder with `Gusset` and `Install Gusset (Mac).command` in it.
+2. Open **Terminal**: press **Command-Space**, type `Terminal`, press **Return**.
+3. Type `bash` and then **one space**. Don't press Return yet.
+4. Drag `Install Gusset (Mac).command` from Finder into the Terminal window. Its location appears after `bash `.
+5. Press **Return** and follow what it says. When it says **Done!**, close Terminal and open Fusion.
+
+This runs the installer without asking macOS to "open" it, so the security block never comes up.
+
+**Way 2: Privacy & Security (only if you know an admin password for this Mac)**
+
+1. Double-click `Install Gusset (Mac).command`. macOS says it can't be opened. Click **Done** (not Move to Trash).
+2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
+3. Next to *"Install Gusset (Mac).command" was blocked*, click **Open Anyway**.
+4. Click **Open Anyway** again and type the Mac's admin password.
+5. The installer opens in Terminal. Follow what it says.
+
+The **Open Anyway** button only shows for about an hour after step 1. If it's gone, do step 1 again. (The old "right-click > Open" trick stopped working in macOS 15 Sequoia.)
+
+**Way 3: Copy it by hand (no Terminal, no admin)**
+
+1. In Finder, choose **Go > Go to Folder** (Shift-Command-G), paste this and press Return:
+   `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns`
+2. Drag the unzipped **`Gusset`** folder into that window. If a `Gusset` folder is already there, quit Fusion first and choose **Replace**.
+3. Open Fusion. If the tab doesn't appear, use **Scripts and Add-Ins > Gusset > Run** and tick **Run on Startup**.
+
+After any of these, updates come through Gusset itself (**Update now**), so you won't need to do this again.
 
 ## Updates
 
