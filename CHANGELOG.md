@@ -10,6 +10,7 @@ Every version of Gusset, newest first. Each "- " line under a version shows in t
 **Adding to this file:** add your line under **Unreleased** in your pull request. A mentor renames it to the version number when releasing. One line per change: say what changed, for the person using it.
 
 ## Unreleased
+- Mac install instructions now cover Macs without an admin password, and the Privacy & Security "Open Anyway" steps.
 
 ## 0.13.3 - Gusset logo
 
