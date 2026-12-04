@@ -184,7 +184,16 @@ def _show_hide(inputs) -> None:
     # While picking pockets, clicks must not change the face/sketch selections.
     picking = _picking(inputs)
     for input_id in (ID_FACE, ID_SKETCH):
-        inputs.itemById(input_id).isEnabled = not picking
+        sel = inputs.itemById(input_id)
+        # Fusion refuses to enable/disable a hidden selection box ("Cannot enable/disable,
+        # SelectionCommandInput is not visible"), which crashed Lighten on open (issues #12, #13).
+        # A hidden box can't be clicked anyway, so only grey out the ones that are showing.
+        if not sel.isVisible:
+            continue
+        try:
+            sel.isEnabled = not picking
+        except RuntimeError as exc:   # never let a cosmetic grey-out stop the dialog
+            _log.warning("Lighten: couldn't %s '%s': %s", "disable" if picking else "enable", input_id, exc)
     inputs.itemById(ID_CLEAR).isVisible = bool(_state.get("keep"))
 
 
