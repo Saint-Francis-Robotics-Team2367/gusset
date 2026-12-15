@@ -10,6 +10,12 @@ Every version of Gusset, newest first. Each "- " line under a version shows in t
 **Adding to this file:** add your line under **Unreleased** in your pull request. A mentor renames it to the version number when releasing. One line per change: say what changed, for the person using it.
 
 ## Unreleased
+
+## 0.13.4 - Lighten fix
+
+- Lighten opens again. It was stopping with "Gusset couldn't finish open" on Windows.
+- Error details no longer show your computer's user name, so they're safe to paste into a bug report.
+- The Mac installer works again if you downloaded Gusset with GitHub's green "Code > Download ZIP" button.
 - Mac install instructions now cover Macs without an admin password, and the Privacy & Security "Open Anyway" steps.
 
 ## 0.13.3 - Gusset logo

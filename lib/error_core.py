@@ -98,8 +98,10 @@ def scrub(text: str, home: Optional[str] = None) -> str:
     out = text or ""
     if home and len(home) > 3:
         out = out.replace(home, "~").replace(home.replace("\\", "/"), "~")
-    out = re.sub(r"(/Users/|/home/)[^/\s'\"]+", r"\1<user>", out)
-    out = re.sub(r"([A-Za-z]:\\Users\\)[^\\\s'\"]+", r"\1<user>", out)
+    out = re.sub(r"(/Users/|/home/)[^/\\\s'\"]+", r"\1<user>", out)
+    # Windows paths, including Fusion's mixed form "C:\Users/name/AppData\..." (issue #12):
+    # either slash may follow "Users" and end the name.
+    out = re.sub(r"([A-Za-z]:[\\/]Users[\\/])[^\\/\s'\"]+", r"\1<user>", out, flags=re.I)
     return out
 
 

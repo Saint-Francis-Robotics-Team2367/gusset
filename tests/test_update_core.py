@@ -79,6 +79,14 @@ class ErrorTests(unittest.TestCase):
         self.assertNotIn("jdoe", out)
         self.assertEqual(ec.scrub("/Users/me/a", home="/Users/me"), "~/a")
 
+    def test_privacy_scrub_mixed_windows_slashes(self):
+        # Fusion on Windows writes paths like this (issues #12 and #13 leaked the name).
+        text = ('File "C:\\Users/Someone/AppData/Roaming/Autodesk/x.py", '
+                'C:/Users/Someone/y, c:\\users\\Someone\\z')
+        out = ec.scrub(text, home="C:\\Users\\other")
+        self.assertNotIn("Someone", out)
+        self.assertIn("C:\\Users/<user>/AppData", out)
+
     def test_issue_url(self):
         r = ec.explain("Tube: making tubes", ValueError("x"), "trace " * 2000)
         url = ec.issue_url("team/gusset", r, "0.9.4")
