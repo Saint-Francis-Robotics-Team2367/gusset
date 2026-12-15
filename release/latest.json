@@ -1,9 +1,12 @@
 {
-  "version": "0.13.3",
-  "zip": "https://github.com/Saint-Francis-Robotics-Team2367/gusset/releases/download/v0.13.3/Gusset-0.13.3.zip",
-  "sha256": "f60b8b5f104be7c78f55ede1c4fd5304b95fa13e763562529d8143fb778788f9",
-  "released": "2026-11-24",
+  "version": "0.13.4",
+  "zip": "https://github.com/Saint-Francis-Robotics-Team2367/gusset/releases/download/v0.13.4/Gusset-0.13.4.zip",
+  "sha256": "5cb9cb94c95d0425d3bffcb74b1b1ca34427b7f3ff8aa5e369a1aa30e18ed6ff",
+  "released": "2026-12-03",
   "notes": [
-    "Gusset has a logo! It shows in the Settings window and in Fusion's Scripts and Add-Ins list."
+    "Lighten opens again. It was stopping with \"Gusset couldn't finish open\" on Windows.",
+    "Error details no longer show your computer's user name, so they're safe to paste into a bug report.",
+    "The Mac installer works again if you downloaded Gusset with GitHub's green \"Code > Download ZIP\" button.",
+    "Mac install instructions now cover Macs without an admin password, and the Privacy & Security \"Open Anyway\" steps."
   ]
 }
